@@ -10,6 +10,7 @@ import ServicePage from "./Pages/ServicePage";
 import AboutPage from "./Pages/AboutPage";
 import RequestForm from "./Components/RequestForm";
 import ContactPage from "./Pages/ContactPage";
+import FAQPage from "./Pages/FAQPage";
 
 function App() {
   return (
@@ -33,6 +34,7 @@ function App() {
           <Route path="/services" element={<ServicePage />}></Route>
           <Route path="/about" element={<AboutPage />}></Route> 
           <Route path="/contact" element={<ContactPage />}></Route>
+          <Route path="/faq" element={<FAQPage />}></Route>
         </Routes>
 
         <br></br>
