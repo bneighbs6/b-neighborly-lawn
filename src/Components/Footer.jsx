@@ -29,7 +29,7 @@ function Footer() {
             <h3 className="fw-bold mb-3">Contact Info</h3>
             <p className="mb-2 text-muted">
               <a
-                href="tel:+14065550123"
+                href="tel:+14062858751"
                 className="text-decoration-none text-dark"
               >
                 <FontAwesomeIcon
