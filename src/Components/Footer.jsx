@@ -10,17 +10,25 @@ function Footer() {
       <div className="container">
         <div className="row">
           {/* FAQ Section */}
+          {/* FAQ Section */}
           <div className="footer-faq-section col-12 col-md-6 text-center text-md-start mb-4 mb-md-0">
-            <h3 className="fw-bold mb-3">FAQ</h3>
-            <h5 className="fw-semibold">Why B. Neighborly Lawn Services?</h5>
+            <h3 className="fw-bold mb-3">Frequently Asked Questions</h3>
+
+            <h5 className="fw-semibold">
+              Why Choose B. Neighborly Lawn Services?
+            </h5>
             <p className="mb-3 text-muted">
-              If you're looking for a professional job completed at an honest
-              cost, look no further.
+              We believe maintaining a beautiful yard should be simple and
+              stress-free. At B. Neighborly Lawn Services, we provide reliable,
+              professional lawn care with attention to detail, honest pricing,
+              and a commitment to customer satisfaction.
             </p>
-            <h5 className="fw-semibold">What Will This Cost Me?</h5>
+
+            <h5 className="fw-semibold">How Much Do Your Services Cost?</h5>
             <p className="text-muted">
-              Pricing depends on the size of your lawn or driveway. We're happy
-              to provide a custom quote—just fill out our request form.
+              Every property is different, which is why we offer personalized
+              pricing based on the size of your property and your specific
+              service needs. Contact us today for a free, no-obligation quote.
             </p>
           </div>
 
