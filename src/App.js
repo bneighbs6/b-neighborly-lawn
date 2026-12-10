@@ -1,47 +1,46 @@
-import "./App.css";
 import Header from "./Components/Header";
-import NavigationBar from "./Components/NavigationBar";
 import Footer from "./Components/Footer";
-import "bootstrap/dist/css/bootstrap.min.css";
-import Logo from "./Components/Logo";
-import HomePage from "../src/Pages/HomePage";
-import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import ScrollToTop from "./Components/ScrollToTop";
+import RequestForm from "./Components/RequestForm";
+
+import HomePage from "./Pages/HomePage";
 import ServicePage from "./Pages/ServicePage";
 import AboutPage from "./Pages/AboutPage";
-import RequestForm from "./Components/RequestForm";
 import ContactPage from "./Pages/ContactPage";
 import FAQPage from "./Pages/FAQPage";
+
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+
+import "bootstrap/dist/css/bootstrap.min.css";
+import "./App.css";
 
 function App() {
   return (
     <Router>
+      <ScrollToTop />
+
       <div className="App">
-        <div id="header">
+
+        {/* Header */}
+        <header id="header">
           <Header />
-        </div>
+        </header>
 
-        {/* <div id="nav-bar">
-          <NavigationBar />
-        </div> */}
+        {/* Page Content */}
+        <main className="main-content">
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/request-a-quote" element={<RequestForm />} />
+            <Route path="/services" element={<ServicePage />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/faq" element={<FAQPage />} />
+          </Routes>
+        </main>
 
-        {/* <div id="logo">
-          <Logo />
-        </div> */}
+        {/* Footer */}
+        <Footer />
 
-        <Routes>
-          <Route exact={true} path="/" element={<HomePage />}></Route>
-          <Route path="/request-a-quote" element={<RequestForm />}></Route>
-          <Route path="/services" element={<ServicePage />}></Route>
-          <Route path="/about" element={<AboutPage />}></Route> 
-          <Route path="/contact" element={<ContactPage />}></Route>
-          <Route path="/faq" element={<FAQPage />}></Route>
-        </Routes>
-
-        <br></br>
-
-        <div>
-          <Footer />
-        </div>
       </div>
     </Router>
   );
