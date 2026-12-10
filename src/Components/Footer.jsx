@@ -1,6 +1,6 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faEnvelope as faEnvelopeSolid  } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope as faEnvelopeSolid, faPhone  } from "@fortawesome/free-solid-svg-icons";
 import { faInstagramSquare } from "@fortawesome/free-brands-svg-icons"; 
 
 
@@ -27,6 +27,16 @@ function Footer() {
           {/* Contact Info Section */}
           <div className="footer-contact-section col-12 col-md-6 text-center text-md-start">
             <h3 className="fw-bold mb-3">Contact Info</h3>
+            <p className="mb-2">
+              <a>
+                <FontAwesomeIcon
+                  icon={faPhone}
+                  className="fa-solid phone-icon"
+                  size="2x"
+                  />
+              </a>
+              (406)285-8751
+            </p>
             <p className="mb-2 text-muted">
               <a href="mailto:b.neighborlylawnservices@gmail.com">
                 <FontAwesomeIcon
