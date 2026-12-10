@@ -97,11 +97,11 @@ code {
 
 /* Pages CSS */
 
-.services-page, .about-page, .contact-page {
-  display: flex; /* Use flexbox */
-  justify-content: center; /* Center horizontally */
-  align-items: center; /* Center vertically */
-  min-height: 200px; /* Set a minimum height for the cards */
+.services-page, .about-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
   max-height: fit-content;
 }
 
@@ -134,6 +134,48 @@ code {
   color: #0ced77;
   margin-right: 8px; /* optional spacing to separate from label */
   vertical-align: middle;
+}
+
+/* Contact Page CSS */
+
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 400px;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  color: #212529;
+  font-size: 1.1rem;
+}
+
+.contact-item svg {
+  width: 32px;
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.contact-item span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-item:hover {
+  color: #003f85;
 }
 
 
