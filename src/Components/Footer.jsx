@@ -107,7 +107,7 @@ function Footer() {
             </div>
 
             <Link
-              to="/request"
+              to="/request-a-quote"
               className="footer-quote-btn mt-3"
             >
               Request a Free Quote
