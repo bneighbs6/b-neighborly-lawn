@@ -40,7 +40,7 @@ function HomePage() {
                 Montana and surrounding communities.
               </p>
 
-              <Link to="/request" className="home-quote-btn">
+              <Link to="/request-a-quote" className="home-quote-btn">
                 Request a Free Quote
               </Link>
 
@@ -254,7 +254,7 @@ function HomePage() {
             time maintaining it.
           </p>
 
-          <Link to="/request" className="home-quote-btn">
+          <Link to="/request-a-quote" className="home-quote-btn">
             Get My Free Quote
           </Link>
         </Container>
