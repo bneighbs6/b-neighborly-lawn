@@ -24,6 +24,7 @@ function NavigationBar() {
               <Dropdown.Item href="/services">Services</Dropdown.Item>
               <Dropdown.Item href="/request-a-quote">Request A Quote</Dropdown.Item>
               <Dropdown.Item href="/about">About</Dropdown.Item>
+              <Dropdown.Item href="/contact">Contact</Dropdown.Item>
             </Dropdown.Menu>
           </Dropdown>
         ) : (
@@ -40,6 +41,9 @@ function NavigationBar() {
             </Nav.Link>
             <Nav.Link href="/about">
               <button className="uniform-btn-nav">About</button>
+            </Nav.Link>
+            <Nav.Link href="/contact">
+              <button className="uniform-btn-nav">Contact</button>
             </Nav.Link>
           </Nav>
         )}

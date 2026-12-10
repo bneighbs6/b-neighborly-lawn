@@ -9,6 +9,7 @@ import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import ServicePage from "./Pages/ServicePage";
 import AboutPage from "./Pages/AboutPage";
 import RequestForm from "./Components/RequestForm";
+import ContactPage from "./Pages/ContactPage";
 
 function App() {
   return (
@@ -31,6 +32,7 @@ function App() {
           <Route path="/request-a-quote" element={<RequestForm />}></Route>
           <Route path="/services" element={<ServicePage />}></Route>
           <Route path="/about" element={<AboutPage />}></Route> 
+          <Route path="/contact" element={<ContactPage />}></Route>
         </Routes>
 
         <br></br>
