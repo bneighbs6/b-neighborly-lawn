@@ -27,15 +27,18 @@ function Footer() {
           {/* Contact Info Section */}
           <div className="footer-contact-section col-12 col-md-6 text-center text-md-start">
             <h3 className="fw-bold mb-3">Contact Info</h3>
-            <p className="mb-2">
-              <a>
+            <p className="mb-2 text-muted">
+              <a
+                href="tel:+14065550123"
+                className="text-decoration-none text-dark"
+              >
                 <FontAwesomeIcon
                   icon={faPhone}
-                  className="fa-solid phone-icon"
+                  className="phone-icon me-2"
                   size="2x"
-                  />
+                />
+                (406) 285-8751
               </a>
-              (406)285-8751
             </p>
             <p className="mb-2 text-muted">
               <a href="mailto:b.neighborlylawnservices@gmail.com">
