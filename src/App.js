@@ -39,7 +39,7 @@ function App() {
 
         <br></br>
 
-        <div id="footer">
+        <div>
           <Footer />
         </div>
       </div>
