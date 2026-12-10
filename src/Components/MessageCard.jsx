@@ -1,14 +1,8 @@
 import React from "react";
-import { Button, Card, Nav } from "react-bootstrap";
+import { Button, Card } from "react-bootstrap";
+import { Link } from "react-router-dom";
 
-function MessageCard({ title, subject, service, onSelectService, disabled }) {
-
-  const handleClick = () => {
-    if (!disabled) {
-      onSelectService(service);
-    }
-  };
-
+function MessageCard({ title, subject, service, disabled = false }) {
   return (
     <Card className="home-page-card h-100 shadow-sm text-center">
       <Card.Body className="d-flex flex-column justify-content-between">
@@ -17,22 +11,28 @@ function MessageCard({ title, subject, service, onSelectService, disabled }) {
           <p className="text-muted">{subject}</p>
         </div>
 
-        <p className="mt-4">
+        <p className="mt-4 mb-0">
           {disabled ? (
             <Button variant="secondary" disabled>
               Coming Soon
             </Button>
           ) : (
-            <Nav.Link href="/request-a-quote" className="d-inline p-0" onClick={handleClick}>
+            <>
               <Button
+                as={Link}
+                to="/request-a-quote"
+                state={{ selectedService: service }}
                 variant="primary"
-                style={{ backgroundColor: "#003f85", border: "none" }}
+                style={{
+                  backgroundColor: "#003f85",
+                  border: "none",
+                }}
               >
-                Click Here
+                Request a Quote
               </Button>
-            </Nav.Link>
+              {" "}for professional {service.toLowerCase()}.
+            </>
           )}
-          {!disabled && <> to receive a quote for professional {service}.</>}
         </p>
       </Card.Body>
     </Card>
