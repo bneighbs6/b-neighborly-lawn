@@ -49,7 +49,7 @@ function HomePage() {
 
             <Col md={6}>
               <img
-                src={`${process.env.PUBLIC_URL}/images/lawn-hero.jpg`}
+                src={`${process.env.PUBLIC_URL}/media/generalImage.png`}
                 alt="Beautifully maintained residential lawn"
                 className="hero-image"
               />
