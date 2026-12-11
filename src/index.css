@@ -317,12 +317,140 @@ code {
   }
 }
 
+/* =========================
+   About Page CSS
+========================= */
+
 .about-page {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 200px;
-  max-height: fit-content;
+  width: 100%;
+}
+
+/* About Hero */
+
+.about-hero {
+  background-color: #f4f6f8;
+  color: #003f85;
+}
+
+/* Our Story */
+
+.about-story {
+  background-color: white;
+}
+
+.about-section-title {
+  color: #003f85;
+  font-size: 2.25rem;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  color: #6c757d;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* Owner Image */
+
+.about-owner-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Owner Signature */
+
+.about-owner-signature {
+  border-left: 4px solid #0ced77;
+  padding-left: 16px;
+  margin-top: 30px;
+}
+
+.about-owner-signature h5 {
+  color: #003f85;
+}
+
+/* Mission Statement */
+
+.about-mission {
+  background-color: #003f85;
+  color: white;
+}
+
+.about-mission h2 {
+  color: #0ced77;
+}
+
+.about-mission-text {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.4rem;
+  line-height: 1.8;
+}
+
+/* Company Values */
+
+.about-values {
+  background-color: white;
+}
+
+.about-value-item {
+  height: 100%;
+  padding: 15px;
+}
+
+.about-value-item p {
+  line-height: 1.6;
+}
+
+/* Local Community */
+
+.about-community {
+  background-color: #f4f6f8;
+}
+
+.about-community-icon {
+  color: #003f85;
+  font-size: 3rem;
+}
+
+.about-community-text {
+  max-width: 750px;
+  margin: 0 auto 25px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Mobile Responsiveness */
+
+@media (max-width: 767.98px) {
+  .about-owner-image {
+    height: 350px;
+  }
+
+  .about-section-title {
+    font-size: 1.8rem;
+  }
+
+  .about-description {
+    font-size: 1rem;
+  }
+
+  .about-mission-text {
+    font-size: 1.15rem;
+  }
+
+  .about-community-text {
+    font-size: 1rem;
+  }
+
+  .about-story .row {
+    --bs-gutter-y: 2rem;
+  }
 }
 
 .card {
